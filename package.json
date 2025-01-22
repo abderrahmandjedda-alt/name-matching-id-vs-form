@@ -1,0 +1,26 @@
+{
+  "name": "name-matching-id-vs-form",
+  "version": "0.1.0",
+  "description": "Compare the name on an ID document with the name someone typed. Handles accents, word order, initials and missing middle names.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "name-match": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "kyc",
+    "name-matching",
+    "fuzzy-matching",
+    "id-verification",
+    "jaro-winkler",
+    "onboarding",
+    "ekyc"
+  ],
+  "license": "MIT"
+}
